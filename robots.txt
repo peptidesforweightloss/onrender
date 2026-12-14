@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://peptidesforweightloss.onrender.com/sitemap.xml
